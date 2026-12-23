@@ -29,4 +29,4 @@ Get a free API key from https://aistudio.google.com/app/apikey and enter it in t
 - AI can make mistakes, so check important facts with your original notes.
 
 ## Author
-Hema Nandini
+Hema Nandini Bollikonda
