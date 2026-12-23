@@ -1,7 +1,7 @@
 # 🤖 AI Study Assistant 🎓
 
 ## 🌐 Live Demo
-🚀 **Try it here:** https://your-app-link.streamlit.app
+🚀 Try it here: https://ai-study-assistant-n.streamlit.app/
 
 An AI-powered study web app built using Python, Streamlit and Google Gemini. Upload your notes, ask questions and test yourself with quizzes.
 
