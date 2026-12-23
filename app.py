@@ -204,9 +204,9 @@ def show_quiz(quiz):
             for i, option in enumerate(q["options"]):
                 line = f"{'ABCD'[i]}) {option}"
                 if i == q["answer"]:
-                    st.success(line)  # green
+                    st.success(f"✅ {line}")  # green
                 elif i == pick:
-                    st.error(line)  # red
+                    st.error(f"❌ {line}")  # red
                 else:
                     st.write(line)
             if pick == q["answer"]:
