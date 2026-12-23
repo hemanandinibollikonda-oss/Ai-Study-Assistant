@@ -36,4 +36,3 @@ AI can make mistakes, so check important facts with your original notes. Do not 
 
 ## 👩‍💻 Developed By
 Hema Nandini Bollikonda
-B.Tech – Artificial Intelligence and Machine Learning
